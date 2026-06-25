@@ -151,3 +151,4 @@ Die Teamlogos, Spieldetails, Statistik-PDFs, Spielartikel und YouTube-Videos wer
 - direkte YouTube-Links fuer 27 Spiele ergänzt
 - Leverkusen gegen ESA Grimma Volleys als nicht verfügbares Video markiert
 - YouTube-Aufrufzahlen fuer 27 verfügbare Videos erfasst
+- defekte Live-Statistik-PDFs fuer drei Spiele durch funktionierende offizielle SAMS-PDFs ersetzt

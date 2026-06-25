@@ -1028,6 +1028,7 @@ const games = [
       }
     ],
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779396672",
+    "statsUrl": "https://distributor.sams-score.de/scoresheet/pdf/62623b2e-05ad-4a4c-9104-26e02c389738/3053",
     "videoUrl": "https://www.youtube.com/watch?v=Cv1kURO4-LE",
     "youtubeViews": 3442
   },
@@ -1526,6 +1527,7 @@ const games = [
       }
     ],
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780588221",
+    "statsUrl": "https://distributor.sams-score.de/scoresheet/pdf/e2c2d566-adbd-473a-97d2-9d5242bbace1/3187",
     "videoUrl": "https://www.youtube.com/watch?v=0z3HJ2ygdMQ",
     "youtubeViews": 977
   },
@@ -1742,6 +1744,7 @@ const games = [
       }
     ],
     "articleUrl": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=781380421",
+    "statsUrl": "https://distributor.sams-score.de/scoresheet/pdf/3dbf466c-ee73-4510-a6fe-d41503bd629c/3180",
     "videoUrl": "https://www.youtube.com/watch?v=ObA0LyrgReg",
     "youtubeViews": 1888
   }
