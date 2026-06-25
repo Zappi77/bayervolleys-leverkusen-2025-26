@@ -91,6 +91,12 @@ Bei sehr langer Seite kann die Hoehe erhoeht werden. Alternativ ist ein normaler
 
 Das Repository kann auch direkt mit GitHub Pages veroeffentlicht werden:
 
+Repository:
+
+```text
+https://github.com/Zappi77/bayervolleys-leverkusen-2025-26
+```
+
 1. GitHub-Repository oeffnen.
 2. `Settings` -> `Pages`.
 3. `Deploy from a branch` auswaehlen.
@@ -128,7 +134,7 @@ git push
 
 ## Hinweise
 
-Die Teamlogos, Spieldetails, Statistik-PDFs, Spielartikel und YouTube-Videos werden extern verlinkt. Bildergalerien sind derzeit nicht hinterlegt. Ein eigenes GitHub-Repository ist für dieses Projekt noch nicht angelegt.
+Die Teamlogos, Spieldetails, Statistik-PDFs, Spielartikel und YouTube-Videos werden extern verlinkt. Bildergalerien sind derzeit nicht hinterlegt.
 
 ## Änderungshistorie
 
