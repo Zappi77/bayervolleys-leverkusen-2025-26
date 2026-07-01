@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>BayerVolleys Leverkusen - Saison 2025/26</title>
-  <link rel="stylesheet" href="styles.css?v=bayervolleys-20260624">
+  <link rel="stylesheet" href="styles.css?v=bayervolleys-20260701-4">
 </head>
 <body>
   <main class="page-shell">
     <header class="page-header">
       <p class="eyebrow header-eyebrow">Sparda 2. Liga Pro · Saison 2025/26</p>
       <h1>BayerVolleys Leverkusen</h1>
-      <p class="summary">Alle 28 Saisonspiele als Karten nach der Skizze: Datum, Spielnummer, Logos, Ergebnis, Satzstände, Tabellenplatz, MVPs, tabellarische Daten/Zahlen und YouTube-Links, soweit bereits bekannt.</p>
+      <p class="summary">Alle 28 Saisonspiele als Karten: Datum, Spielnummer, Logos, Ergebnis, Satzstände, Tabellenplatz, MVPs, tabellarische Daten/Zahlen, Spielberichte, YouTube-Links und Aufrufe.</p>
       <nav class="section-nav" aria-label="Sprungnavigation">
         <a href="#spielkarten">Spielkarten</a>
         <a href="#punkteverlauf">Kette der Saisonspiele</a>
@@ -140,6 +140,14 @@
     </section>
   </main>
 
+  <footer class="site-footer">
+    <p>&copy; 2026 Dr. Knud Zabrocki</p>
+    <nav aria-label="Rechtliche Hinweise">
+      <a href="https://knud-zabrocki.de/impressum/">Impressum</a>
+      <a href="https://knud-zabrocki.de/datenschutz/">Datenschutz</a>
+    </nav>
+  </footer>
+
   <template id="game-card-template">
     <article class="game-card">
       <div class="card-topline">
@@ -203,9 +211,14 @@
 
       <div class="links-row">
         <a class="card-link detail-link" target="_blank" rel="noreferrer">Spieldetails</a>
+        <a class="card-link official-report-link" target="_blank" rel="noreferrer">Offizieller Spielbericht</a>
         <a class="card-link stats-link" target="_blank" rel="noreferrer">Spielstatistik</a>
-        <a class="card-link article-link disabled" target="_blank" rel="noreferrer">Artikel</a>
         <a class="card-link video-link disabled" target="_blank" rel="noreferrer">YouTube Video</a>
+      </div>
+
+      <div class="articles-row">
+        <span class="label">Artikel zum Spiel</span>
+        <div class="article-links"></div>
       </div>
 
       <div class="media-row">
@@ -214,8 +227,8 @@
     </article>
   </template>
 
-  <script src="games.js?v=bayervolleys-20260624"></script>
-  <script src="cross-table.js?v=bayervolleys-20260624"></script>
-  <script src="app.js?v=bayervolleys-20260624"></script>
+  <script src="games.js?v=bayervolleys-20260701-4"></script>
+  <script src="cross-table.js?v=bayervolleys-20260701-4"></script>
+  <script src="app.js?v=bayervolleys-20260701-4"></script>
 </body>
 </html>

@@ -112,6 +112,542 @@ const teamLogoUrls = {
   "VCO Dresden": "https://www.volleyball-bundesliga.de/uploads/33ebca47-ee88-4505-80a3-8f625a651bdc/Dresden.png"
 };
 
+const matchArticles = {
+  "3003": [
+    {
+      "title": "Wildcats starten mit einer Niederlage",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778419776",
+      "origin": "SWS"
+    },
+    {
+      "title": "Volleys lassen ihr Potenzial aufblitzen",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778411928",
+      "origin": "BVL"
+    },
+    {
+      "title": "Nächster Schritt zum Top-Team",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778388725",
+      "origin": "BVL"
+    },
+    {
+      "title": "Start in die neue Saison in der Ferne",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778383090",
+      "origin": "SWS"
+    }
+  ],
+  "3010": [
+    {
+      "title": "Volleys jubeln nach 145 Minuten",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778504288",
+      "origin": "BVL"
+    },
+    {
+      "title": "Leverkusen entführt Zusatzpunkt aus Straubing",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778488123",
+      "origin": "STR"
+    },
+    {
+      "title": "Mammut-Tour für die Volleys",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778466715",
+      "origin": "BVL"
+    },
+    {
+      "title": "Straubing empfängt BayerVolleys Leverkusen",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778459251",
+      "origin": "STR"
+    }
+  ],
+  "3017": [
+    {
+      "title": "Tiebreak-Niederlage in Leverkusen",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778584359",
+      "origin": "TVP"
+    },
+    {
+      "title": "Volleys beweisen Nervenstärke",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778582330",
+      "origin": "BVL"
+    },
+    {
+      "title": "Volleys messen sich mit starkem Aufsteiger",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778557683",
+      "origin": "BVL"
+    }
+  ],
+  "3022": [
+    {
+      "title": "Volleys feiern souveränen Derbyerfolg",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778688730",
+      "origin": "BVL"
+    },
+    {
+      "title": "Köln unterliegt Leverkusen mit 1:3",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778671199",
+      "origin": "DSK"
+    },
+    {
+      "title": "Volleys vor Duell mit hohem Reiz",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778650614",
+      "origin": "BVL"
+    },
+    {
+      "title": "Erstes Heimspiel, großes Derby",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778627301",
+      "origin": "DSK"
+    }
+  ],
+  "3031": [
+    {
+      "title": "Volleys feiern turbulenten Erfolg",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778802052",
+      "origin": "BVL"
+    },
+    {
+      "title": "Zwei Fünf-Satz-Niederlagen",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778798668",
+      "origin": "TVD"
+    },
+    {
+      "title": "Leverkusen will starken Start ausbauen",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778766502",
+      "origin": "BVL"
+    }
+  ],
+  "3041": [
+    {
+      "title": "Volleys geraten nur kurz in Schwierigkeiten",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779030861",
+      "origin": "BVL"
+    },
+    {
+      "title": "starker Start, enttäuschendes Ende",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779023766",
+      "origin": "TVH"
+    },
+    {
+      "title": "Ausgeruht und mit neuer Energie",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778971334",
+      "origin": "TVH"
+    },
+    {
+      "title": "Volleys vor Duell mit Traditionsteam",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=778969826",
+      "origin": "BVL"
+    }
+  ],
+  "3045": [
+    {
+      "title": "Volleys fehlt gegen Grimma der Rhythmus",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779197920",
+      "origin": "BVL"
+    },
+    {
+      "title": "Volleys ziehen Stärke aus Favoritenrolle",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779154761",
+      "origin": "BVL"
+    }
+  ],
+  "3053": [
+    {
+      "title": "Volleys fehlt in Düsseldorf der Rhythmus",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779396672",
+      "origin": "BVL"
+    },
+    {
+      "title": "Verdienter 3:0 Heimsieg.",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779395028",
+      "origin": "ESD"
+    },
+    {
+      "title": "Derby in Düsseldorf.",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779352993",
+      "origin": "ESD"
+    },
+    {
+      "title": "Erkältungswelle hat Volleys im Griff",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779350528",
+      "origin": "BVL"
+    }
+  ],
+  "3057": [
+    {
+      "title": "Volleys unterliegen Waldgirmes",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779503595",
+      "origin": "BVL"
+    },
+    {
+      "title": "Waldgirmes gewinnt hochklassiges Spiel.",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779501010",
+      "origin": "TVW"
+    },
+    {
+      "title": "Unbekannter Gegner für die Volleys",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779462842",
+      "origin": "BVL"
+    },
+    {
+      "title": "TVW Damen wollen zuhause wieder punkten",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779446660",
+      "origin": "TVW"
+    }
+  ],
+  "3066": [
+    {
+      "title": "Denkwürdiges Volleyballmatch in Leverkusen",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779611657",
+      "origin": "BVL"
+    },
+    {
+      "title": "Volleys stehen vor harter Prüfung",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779569486",
+      "origin": "BVL"
+    }
+  ],
+  "3077": [
+    {
+      "title": "Volleys kontrollieren die Partie",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779715494",
+      "origin": "BVL"
+    },
+    {
+      "title": "Bayer Volleys leider zu stark",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779692170",
+      "origin": "NVM"
+    },
+    {
+      "title": "Niederlage stimmt Volleys zuversichtlich",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779669753",
+      "origin": "BVL"
+    },
+    {
+      "title": "„Geteilter“ Doppelspieltag startet daheim",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779664056",
+      "origin": "NVM"
+    }
+  ],
+  "3080": [
+    {
+      "title": "Volleys kommen nicht in Schwung",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779817221",
+      "origin": "BVL"
+    },
+    {
+      "title": "Rote Raben souverän",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779797845",
+      "origin": "RRV"
+    },
+    {
+      "title": "Volleys geben Favoritenrolle ab",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779778752",
+      "origin": "BVL"
+    },
+    {
+      "title": "Raben wollen einen beherzten Kampf liefern",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779767439",
+      "origin": "RRV"
+    }
+  ],
+  "3089": [
+    {
+      "title": "Sieg und Niederlage für die Volleys",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780034530",
+      "origin": "BVL"
+    },
+    {
+      "title": "Leverkusen setzt sich beim BBSC durch",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780021155",
+      "origin": "BER"
+    },
+    {
+      "title": "Zweites Wochenendspiel gegen Leverkusen",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779982155",
+      "origin": "BER"
+    }
+  ],
+  "3094": [
+    {
+      "title": "Deutlicher Sieg zum Rückrundenstart",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780025257",
+      "origin": "SWS"
+    },
+    {
+      "title": "Enorme Belastung für die Volleys",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779993503",
+      "origin": "BVL"
+    },
+    {
+      "title": "Start in die Rückrunde",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=779985862",
+      "origin": "SWS"
+    }
+  ],
+  "3101": [
+    {
+      "title": "Bayer unterliegt nach großem Kampf",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780122793",
+      "origin": "BVL"
+    },
+    {
+      "title": "NawaRo entführt Dreier aus Leverkusen!",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780095356",
+      "origin": "STR"
+    },
+    {
+      "title": "Volleys sehen Chance in Außenseiterrolle",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780088847",
+      "origin": "BVL"
+    },
+    {
+      "title": "Erstmalig auswärts 2026",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780076274",
+      "origin": "STR"
+    }
+  ],
+  "3108": [
+    {
+      "title": "Weite Reise & eine Niederlage für Volleys",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780213659",
+      "origin": "BVL"
+    },
+    {
+      "title": "TVP gewinnt 3:0 gegen Leverkusen",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780192030",
+      "origin": "TVP"
+    },
+    {
+      "title": "Volleys wollen aus Tief heraus",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780174313",
+      "origin": "BVL"
+    },
+    {
+      "title": "TVP empfängt Leverkusen zum Heimdoppel",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780156002",
+      "origin": "TVP"
+    }
+  ],
+  "3113": [
+    {
+      "title": "Volleys setzen gute Tradition im Derby fort",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780311214",
+      "origin": "BVL"
+    },
+    {
+      "title": "Derbyniederlage beendet Kölner Siegesserie",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780304906",
+      "origin": "DSK"
+    },
+    {
+      "title": "Volleys freuen sich auf Highlight",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780263943",
+      "origin": "BVL"
+    },
+    {
+      "title": "Nach dem Derby ist vor dem Derby",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780229448",
+      "origin": "DSK"
+    }
+  ],
+  "3122": [
+    {
+      "title": "Heimsieg gegen Leverkusen",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780423094",
+      "origin": "TVD"
+    },
+    {
+      "title": "Volleys spüren hohe Qualität der Rivalen",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780361782",
+      "origin": "BVL"
+    },
+    {
+      "title": "Bayer Volleys Leverkusen zu Gast",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780323354",
+      "origin": "TVD"
+    }
+  ],
+  "3132": [
+    {
+      "title": "Volleys dominieren gegen Hörde",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780483423",
+      "origin": "BVL"
+    },
+    {
+      "title": "Sauermann fordert Kampf und Einsatz",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780449832",
+      "origin": "BVL"
+    }
+  ],
+  "3136": [
+    {
+      "title": "ESA VOLLEYS unterliegen Leverkusen mit 1:3",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780558172",
+      "origin": "EGV"
+    },
+    {
+      "title": "Volleys gehen auf Tour in den Osten",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780541716",
+      "origin": "BVL"
+    },
+    {
+      "title": "ESA VOLLEYS empfangen LEVERKUSEN",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780534617",
+      "origin": "EGV"
+    }
+  ],
+  "3144": [
+    {
+      "title": "Volleys erleiden einen Dämpfer",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780759531",
+      "origin": "BVL"
+    },
+    {
+      "title": "Volleys befinden sich vor Derby im Aufwind",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780720813",
+      "origin": "BVL"
+    }
+  ],
+  "3148": [
+    {
+      "title": "Erleichterung nach 90 Minuten",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780936950",
+      "origin": "BVL"
+    },
+    {
+      "title": "Volleys wollen Aufwärtstrend fortsetzen",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780890170",
+      "origin": "BVL"
+    }
+  ],
+  "3157": [
+    {
+      "title": "Volleys verpassen Überraschung",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=781017303",
+      "origin": "BVL"
+    },
+    {
+      "title": "VfL Oythe gewinnt 3:1 gegen Leverkusen",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=781005931",
+      "origin": "OYT"
+    },
+    {
+      "title": "Unangenehme Aufgabe für die Volleys",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780988728",
+      "origin": "BVL"
+    },
+    {
+      "title": "Krimisieg im Rücken – nächstes Topspiel",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780938091",
+      "origin": "OYT"
+    }
+  ],
+  "3168": [
+    {
+      "title": "Volleys drehen 0:2-Rückstand",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=781164213",
+      "origin": "BVL"
+    },
+    {
+      "title": "Neuseenland-Volleys mit wichtigem Punkt",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=781152840",
+      "origin": "NVM"
+    },
+    {
+      "title": "Gelungener Test gegen Bonnevoie",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=781135860",
+      "origin": "BVL"
+    },
+    {
+      "title": "Bedeutsame vorletzte Auswärtsreise",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=781125940",
+      "origin": "NVM"
+    }
+  ],
+  "3171": [
+    {
+      "title": "Sauermann kann Volleys nicht helfen",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=781314162",
+      "origin": "BVL"
+    },
+    {
+      "title": "Rote Raben bekommen den Meisterpokal",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=781288259",
+      "origin": "RRV"
+    },
+    {
+      "title": "Sauermann hört als Coach der Volleys auf",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=781285941",
+      "origin": "BVL"
+    },
+    {
+      "title": "Das letzte Heimspiel der Saison",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=781266791",
+      "origin": "RRV"
+    }
+  ],
+  "3180": [
+    {
+      "title": "Gelungener Einstand für Yaglioglu",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=781388896",
+      "origin": "BVL"
+    },
+    {
+      "title": "BBSC mit Abschied von der Liga Pro",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=781380421",
+      "origin": "BER"
+    },
+    {
+      "title": "Saisonfinale bei den BayerVolleys",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=781354298",
+      "origin": "BVL"
+    }
+  ],
+  "3187": [
+    {
+      "title": "Marian Mischo führt Volleys zu zwei Siegen",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780588221",
+      "origin": "BVL"
+    },
+    {
+      "title": "VCO Dresden unterliegt Leverkusen mit 1:3",
+      "url": "https://www.volleyball-bundesliga.de/popup/article/fullArticle.xhtml?articleId=780581531",
+      "origin": "VCO"
+    }
+  ],
+  "3201": []
+};
+
+const officialReportUrls = {
+  "3003": "https://distributor.sams-score.de/scoresheet/pdf/6917bb93-b718-4bec-ac55-849d3a382c07/3003",
+  "3010": "https://distributor.sams-score.de/scoresheet/pdf/a65ccd96-f4d0-427f-9364-82fbc31d995a/3010",
+  "3017": "https://distributor.sams-score.de/scoresheet/pdf/b82238d5-02f7-4305-b589-99741faea9b9/3017",
+  "3022": "https://distributor.sams-score.de/scoresheet/pdf/e1415fb9-0399-4c97-a430-fdf2d7929a60/3022",
+  "3031": "https://distributor.sams-score.de/scoresheet/pdf/921ec619-249f-4d28-a83b-3e09d37df3b0/3031",
+  "3041": "https://distributor.sams-score.de/scoresheet/pdf/ad3112fb-2708-4153-9e5d-4c1dccbfeaaa/3041",
+  "3045": "https://distributor.sams-score.de/scoresheet/pdf/251ac440-93ea-44a7-a9ec-757ce9f88ea5/3045",
+  "3053": "https://distributor.sams-score.de/scoresheet/pdf/62623b2e-05ad-4a4c-9104-26e02c389738/3053",
+  "3057": "https://distributor.sams-score.de/scoresheet/pdf/bdd6710a-e62e-47d8-b3bb-60a2ac6ad916/3057",
+  "3066": "https://distributor.sams-score.de/scoresheet/pdf/f62d221b-fdb9-4e58-80c0-62f0f46a9735/3066",
+  "3077": "https://distributor.sams-score.de/scoresheet/pdf/bd0cf96f-5ae5-4c2f-9abb-9eb07bf7ab9a/3077",
+  "3080": "https://distributor.sams-score.de/scoresheet/pdf/fa9ed7fb-0e47-4bc5-a159-f0dc3805fb06/3080",
+  "3089": "https://distributor.sams-score.de/scoresheet/pdf/151a58ac-024a-466a-9812-bf22de6021d8/3089",
+  "3094": "https://distributor.sams-score.de/scoresheet/pdf/a9c99cba-4b6f-41a8-8339-9998ae4e0afb/3094",
+  "3101": "https://distributor.sams-score.de/scoresheet/pdf/653ee276-a3f3-422e-b278-88a640ed7588/3101",
+  "3108": "https://distributor.sams-score.de/scoresheet/pdf/90ca6ff8-bc33-4333-a035-3fe7a7bdbe73/3108",
+  "3113": "https://distributor.sams-score.de/scoresheet/pdf/8e49e6e0-38c5-47dd-9944-c37657a0e82a/3113",
+  "3122": "https://distributor.sams-score.de/scoresheet/pdf/58371274-25f6-4940-a223-b1f2a6ce9952/3122",
+  "3132": "https://distributor.sams-score.de/scoresheet/pdf/b586141e-1eaa-4d03-ae36-813988e98989/3132",
+  "3136": "https://live.volleyball-bundesliga.de/2025-26/SAMSscore/3136.pdf",
+  "3144": "https://distributor.sams-score.de/scoresheet/pdf/da40e47b-7d0d-4a9d-80b7-381f187099c3/3144",
+  "3148": "https://distributor.sams-score.de/scoresheet/pdf/a8d274ba-49ae-4645-8f80-436921a8a7af/3148",
+  "3157": "https://distributor.sams-score.de/scoresheet/pdf/27c2dd52-b41a-4719-acd1-a600defd4754/3157",
+  "3168": "https://distributor.sams-score.de/scoresheet/pdf/39491cc4-dda1-4898-abee-9e1a7ee83267/3168",
+  "3171": "https://distributor.sams-score.de/scoresheet/pdf/27808e6b-69b2-4787-a5c0-6f57675a2f63/3171",
+  "3180": "https://distributor.sams-score.de/scoresheet/pdf/3dbf466c-ee73-4510-a6fe-d41503bd629c/3180",
+  "3187": "https://distributor.sams-score.de/scoresheet/pdf/e2c2d566-adbd-473a-97d2-9d5242bbace1/3187",
+  "3201": "https://distributor.sams-score.de/scoresheet/pdf/2c8cac03-ed21-456f-84db-9bb9f926256d/3201"
+};
+
+const unavailableStatistics = [3053, 3187, 3180];
+
 const youtubeViewsDate = "25.06.2026";
 
 const youtubeViews = {
@@ -601,144 +1137,144 @@ const playerProfileUrls = {
 
 const gameSummaries = {
   "3003": [
-    "Leverkusen gewann Heimspiel in der Ostermann-Arena gegen Sparkassen Wildcats Stralsund mit 3:0 nach Sätzen.",
-    "Zweitliga-Team von Dirk Sauermann siegt ohne zwei Leistungsträgerinnen 3:0",
-    "Als Artikelquelle ist \"Volleys lassen ihr Potenzial aufblitzen\" aus den VBL-Spieldetails verlinkt."
+    "BayerVolleys Leverkusen startete mit einem 3:0-Heimsieg gegen die Sparkassen Wildcats Stralsund in die Saison.",
+    "Die Gäste hielten über weite Strecken dagegen und hatten besonders im ersten und dritten Satz eigene Chancen.",
+    "Leverkusen spielte die entscheidenden Phasen abgeklärter und sicherte sich dadurch alle drei Punkte."
   ],
   "3010": [
-    "Leverkusen gewann Auswärtsspiel in der turmair Volleyballarena gegen NawaRo Straubing mit 3:2 nach Sätzen.",
-    "Beim hart erkämpften 3:2 in Straubing wird Marian Mischo zur wertvollsten Spielerin gewählt",
-    "Als Artikelquelle ist \"Volleys jubeln nach 145 Minuten\" aus den VBL-Spieldetails verlinkt."
+    "Leverkusen gewann das 145 Minuten lange Auswärtsspiel bei NawaRo Straubing mit 3:2.",
+    "Nach einer 2:0-Satzführung glich Straubing aus, ehe die BayerVolleys den Tiebreak knapp mit 16:14 entschieden.",
+    "Marian Mischo überzeugte bei ihrem ersten Startelfeinsatz und wurde zur MVP gewählt."
   ],
   "3017": [
-    "Leverkusen gewann Heimspiel in der Ostermann-Arena gegen TV Planegg-Krailling mit 3:2 nach Sätzen.",
-    "Der TV Planegg-Krailling verliert in einem umkämpften Spiel im Tiebreak gegen die BayerVolleys Leverkusen (25:18, 18:25, 22:25, 25:20, 15:9).",
-    "Als Artikelquelle ist \"Tiebreak-Niederlage in Leverkusen\" aus den VBL-Spieldetails verlinkt."
+    "Die BayerVolleys setzten sich in einem wechselhaften Heimspiel mit 3:2 gegen den TV Planegg-Krailling durch.",
+    "Nach dem gewonnenen Auftaktsatz gingen die Sätze zwei und drei an Planegg, bevor Leverkusen die Partie erneut drehte.",
+    "Im Tiebreak kontrollierten die Gastgeberinnen das Geschehen und gewannen den Entscheidungssatz mit 15:9."
   ],
   "3022": [
-    "Leverkusen gewann Auswärtsspiel in der Deutsche Sporthochschule Köln, Halle 22 gegen DSHS SnowTrex Köln mit 3:1 nach Sätzen.",
-    "Der Zweitligist setzt sich 3:1 gegen SnowTrex Köln durch",
-    "Als Artikelquelle ist \"Volleys feiern souveränen Derbyerfolg\" aus den VBL-Spieldetails verlinkt."
+    "Leverkusen gewann das Rheinderby bei DSHS SnowTrex Köln mit 3:1.",
+    "Ein sehr deutlicher erster Satz legte die Grundlage, anschließend leistete Köln deutlich mehr Widerstand und holte den dritten Durchgang.",
+    "Im vierten Satz fanden die BayerVolleys wieder zu ihrer Linie und brachten den Auswärtssieg sicher zu Ende."
   ],
   "3031": [
-    "Leverkusen gewann Heimspiel in der Ostermann-Arena gegen TV Dingolfing mit 3:2 nach Sätzen.",
-    "Zweimal in fünf Sätzen unterlag der TV Dingolfing bei seinem ersten Doppel-Auswärts-Wochenende in Hörde und Leverkusen. Dennoch waren die \"Dingos\" mit den beiden gewonnen Punkten zufrieden.",
-    "Als Artikelquelle ist \"Zwei Fünf-Satz-Niederlagen\" aus den VBL-Spieldetails verlinkt."
+    "Die BayerVolleys bezwangen den TV Dingolfing in einer turbulenten Partie mit 3:2.",
+    "Leverkusen ging zweimal nach Sätzen in Führung, doch Dingolfing erzwang mit einem knappen vierten Durchgang den Tiebreak.",
+    "Dort setzte sich Bayer mit 15:8 durch und blieb zwar ungeschlagen, gab wegen des erneuten Fünf-Satz-Siegs aber die Tabellenführung ab."
   ],
   "3041": [
-    "Leverkusen gewann Auswärtsspiel in der Sporthalle Phoenix (Hörde III) gegen TV Hörde mit 3:0 nach Sätzen.",
-    "Drei Punkte waren das Ziel der BayerVolleys im Duell mit dem TV Hörde",
-    "Als Artikelquelle ist \"Volleys geraten nur kurz in Schwierigkeite\" aus den VBL-Spieldetails verlinkt."
+    "Leverkusen erreichte beim TV Hörde mit einem 3:0-Auswärtssieg das Ziel von drei Punkten.",
+    "Nach einem souveränen ersten Satz gerieten die BayerVolleys im zweiten Durchgang bis zum 15:22 deutlich in Rückstand.",
+    "Mehrere Wechsel brachten die Wende zum 27:25, anschließend vollendete Leverkusen den Erfolg in drei Sätzen."
   ],
   "3045": [
-    "Leverkusen verlor Heimspiel in der Ostermann-Arena gegen ESA Grimma Volleys mit 2:3 nach Sätzen.",
-    "Zweitliga-Team leidet beim 2:3 unter einer von mehreren Ausfällen geprägten Woche",
-    "Als Artikelquelle ist \"Volleys fehlt gegen Grimma der Rhythmus\" aus den VBL-Spieldetails verlinkt."
+    "Die BayerVolleys verloren das Heimspiel gegen die ESA Grimma Volleys nach mehr als zwei Stunden mit 2:3.",
+    "Aufgrund mehrerer Ausfälle standen Leverkusen nur neun Spielerinnen zur Verfügung, und Grimma ging zunächst mit 2:0 nach Sätzen in Führung.",
+    "Bayer kämpfte sich noch in den Tiebreak, musste sich dort aber mit 11:15 geschlagen geben."
   ],
   "3053": [
-    "Leverkusen verlor Auswärtsspiel in der DH Brinckmannstraße, Hulda Pankok gegen Eintracht Spontent Düsseldorf mit 0:3 nach Sätzen.",
-    "Zweiligateam fehlt beim 0:3 in Düsseldorf unter Ausfällen und Problemen beim Training",
-    "Als Artikelquelle ist \"Volleys fehlt in Düsseldorf der Rhythmus\" aus den VBL-Spieldetails verlinkt."
+    "Leverkusen unterlag Eintracht Spontent Düsseldorf auswärts klar mit 0:3.",
+    "Ausfälle wichtiger Spielerinnen sowie wechselnde oder ausgefallene Trainingseinheiten erschwerten die Vorbereitung erheblich.",
+    "Den BayerVolleys fehlte dadurch der gewohnte Rhythmus, während Düsseldorf die Partie konsequent kontrollierte."
   ],
   "3057": [
-    "Leverkusen verlor Auswärtsspiel in der Sporthalle der Lahntalschule Atzbach gegen TV Waldgirmes mit 1:3 nach Sätzen.",
-    "Zweitliga-Team von Trainer Dirk Sauermann fehlt beim 1:3 gegen den Aufsteiger die Konstanz",
-    "Als Artikelquelle ist \"Volleys unterliegen Waldgirmes\" aus den VBL-Spieldetails verlinkt."
+    "Die BayerVolleys verloren beim Aufsteiger TV Waldgirmes mit 1:3 und kassierten die zweite Niederlage in Folge.",
+    "Leverkusen gewann den ersten Satz deutlich und lag auch im zweiten Durchgang lange aussichtsreich im Rennen.",
+    "Nach dem knappen 25:27 fehlte den Gästen die nötige Konstanz, sodass Waldgirmes die folgenden Sätze für sich entschied."
   ],
   "3066": [
-    "Leverkusen verlor Heimspiel in der Ostermann-Arena gegen VfL Oythe mit 2:3 nach Sätzen.",
-    "Diese Partie der BayerVolleys wird wohl in die hiesigen Volleyballgeschichtsbücher eingehen.",
-    "Als Artikelquelle ist \"Denkwürdiges Volleyballmatch in Leverkusen\" aus den VBL-Spieldetails verlinkt."
+    "Leverkusen und der VfL Oythe lieferten sich über 160 Minuten ein außergewöhnliches Fünf-Satz-Spiel, das Oythe mit 3:2 gewann.",
+    "Die BayerVolleys drehten im ersten Satz noch einen 12:20-Rückstand und kämpften auch danach immer wieder zurück.",
+    "Der Entscheidungssatz endete erst mit 18:20; trotz der Niederlage erhielt Leverkusen großen Applaus und einen Tabellenpunkt."
   ],
   "3077": [
-    "Leverkusen gewann Auswärtsspiel in der Neuseenlandhalle gegen Neuseenland-Volleys Markkleeberg mit 3:0 nach Sätzen.",
-    "Team von Trainer Dirk Sauermann feiert souveränes 3:0 in Markkleeberg",
-    "Als Artikelquelle ist \"Volleys kontrollieren die Partie\" aus den VBL-Spieldetails verlinkt."
+    "Die BayerVolleys gewannen bei Neuseenland-Volleys Markkleeberg souverän mit 3:0.",
+    "Leverkusen kontrollierte die 78-minütige Partie über weite Strecken und ließ dem Aufsteiger in keinem Satz die Initiative.",
+    "Nach einer kleinen Durststrecke brachte der klare Auswärtssieg wieder drei wichtige Tabellenpunkte."
   ],
   "3080": [
-    "Leverkusen verlor Heimspiel in der Ostermann-Arena gegen Rote Raben Vilsbiburg mit 0:3 nach Sätzen.",
-    "Zweitliga-Team von Coach Dirk Sauermann unterliegt Dresden und Vilsbiburg jeweils 0:3",
-    "Als Artikelquelle ist \"Volleys kommen nicht in Schwung\" aus den VBL-Spieldetails verlinkt."
+    "Die BayerVolleys unterlagen Tabellenführer Rote Raben Vilsbiburg zu Hause deutlich mit 0:3.",
+    "Nach der ebenfalls glatten Niederlage gegen den VCO Dresden war es die zweite 0:3-Niederlage des Heim-Doppelspieltags.",
+    "Vilsbiburg ließ Leverkusen in den drei Sätzen nur 44 Ballpunkte und bestätigte damit seine Spitzenposition."
   ],
   "3089": [
-    "Leverkusen gewann Auswärtsspiel in der Sporthalle Hämmerlingstraße gegen BBSC Berlin mit 3:1 nach Sätzen.",
-    "Zweitliga-Team unterliegt in Stralsund 0:3 und gewinnt in Berlin mit 3:1 Sätzen",
-    "Als Artikelquelle ist \"Sieg und Niederlage für die Volleys\" aus den VBL-Spieldetails verlinkt."
+    "Die BayerVolleys gewannen beim BBSC Berlin mit 3:1 und schlossen das Auswärts-Doppelwochenende mit einem Sieg ab.",
+    "Nach der klaren Niederlage in Stralsund zeigte Leverkusen in Berlin eine deutlich stabilere Leistung.",
+    "Damit nahmen die Volleys trotz personeller Ausfälle drei Punkte aus der Hauptstadt mit."
   ],
   "3094": [
-    "Leverkusen verlor Auswärtsspiel in der Diesterweg-Sporthalle gegen Sparkassen Wildcats Stralsund mit 0:3 nach Sätzen.",
-    "Zweitliga-Team von Coach Dirk Sauermann steht ein Doppelspieltag mit weiten Reisen bevor",
-    "Als Artikelquelle ist \"Enorme Belastung für die Volleys\" aus den VBL-Spieldetails verlinkt."
+    "Leverkusen verlor das Rückspiel bei den Sparkassen Wildcats Stralsund mit 0:3.",
+    "Das Heimteam entschied die Begegnung bereits nach 69 Minuten und gestattete den BayerVolleys lediglich 49 Ballpunkte.",
+    "Stralsund trat gegenüber dem Hinspiel deutlich reifer auf und dominierte die Partie besonders in den entscheidenden Phasen."
   ],
   "3101": [
-    "Leverkusen verlor Heimspiel in der Ostermann-Arena gegen NawaRo Straubing mit 1:3 nach Sätzen.",
-    "Keine Ausbeute im ersten Heimspiel des Jahres",
-    "Als Artikelquelle ist \"Bayer unterliegt nach großem Kampf\" aus den VBL-Spieldetails verlinkt."
+    "Leverkusen musste sich NawaRo Straubing trotz einer starken Leistung mit 1:3 geschlagen geben.",
+    "Die BayerVolleys führten im ersten Satz mit 7:2 und im vierten Durchgang sogar mit 11:5, konnten beide Vorteile aber nicht ins Ziel bringen.",
+    "Der klar gewonnene dritte Satz hielt die Partie lange offen, ehe Straubing die Schlussphase des vierten Satzes für sich entschied."
   ],
   "3108": [
-    "Leverkusen verlor Auswärtsspiel in der Feodor-Lynen-Gymnasium gegen TV Planegg-Krailling mit 0:3 nach Sätzen.",
-    "600 Kilometer hin, knapp 90 Minuten gespielt, 600 Kilometer zurück",
-    "Als Artikelquelle ist \"Weite Reise & eine Niederlage für Volleys\" aus den VBL-Spieldetails verlinkt."
+    "Die BayerVolleys verloren nach der langen Auswärtsreise zum TV Planegg-Krailling mit 0:3.",
+    "Im ersten Satz war Leverkusen bis zum 19:19 auf Augenhöhe, konnte die engen Situationen danach aber nicht für sich nutzen.",
+    "Zusätzlich verletzte sich Cara Beine im dritten Durchgang bei einer Blockaktion am Fuß."
   ],
   "3113": [
-    "Leverkusen gewann Heimspiel in der Ostermann-Arena gegen DSHS SnowTrex Köln mit 3:1 nach Sätzen.",
-    "Zweitliga-Team von Trainer Dirk Sauermann gewinnt gegen Köln mit 3:1 Sätzen",
-    "Als Artikelquelle ist \"Volleys setzen gute Tradition im Derby for\" aus den VBL-Spieldetails verlinkt."
+    "Leverkusen gewann das Heimderby gegen DSHS SnowTrex Köln mit 3:1.",
+    "Im ersten Satz wehrten die BayerVolleys beim 23:24 einen Satzball ab und legten damit die Grundlage für den Erfolg.",
+    "Nach dem Kölner Satzausgleich setzte sich Leverkusen in den Durchgängen drei und vier wieder deutlich durch."
   ],
   "3122": [
-    "Leverkusen verlor Auswärtsspiel in der Sporthalle Höll-Ost gegen TV Dingolfing mit 1:3 nach Sätzen.",
-    "Zweitliga-Team von Dirk Sauermann ist schlechter als in den vergangenen Jahren positioniert",
-    "Als Artikelquelle ist \"Volleys spüren hohe Qualität der Rivalen\" aus den VBL-Spieldetails verlinkt."
+    "Die BayerVolleys verloren das Auswärtsspiel beim TV Dingolfing mit 1:3.",
+    "Dingolfing setzte Leverkusen von Beginn an unter Druck und zeigte vor rund 150 Zuschauern eine klare Leistungssteigerung.",
+    "Ein spannendes Finish im vierten Satz ging an die Gastgeberinnen, die damit den überraschenden Heimsieg vollendeten."
   ],
   "3132": [
-    "Leverkusen gewann Heimspiel in der Ostermann-Arena gegen TV Hörde mit 3:0 nach Sätzen.",
-    "Das Team von Trainer Dirk Sauermann setzt sich in der Zweiten Liga mit 3:0 Sätzen durch",
-    "Als Artikelquelle ist \"Volleys dominieren gegen Hörde\" aus den VBL-Spieldetails verlinkt."
+    "Leverkusen besiegte den TV Hörde in der Ostermann-Arena klar mit 3:0.",
+    "Die BayerVolleys starteten mit viel Energie und entschieden den ersten Satz bereits nach 19 Minuten mit 25:8.",
+    "Hörde steigerte sich im Verlauf, doch Leverkusen blieb fokussiert und sicherte sich verdient alle drei Punkte."
   ],
   "3136": [
-    "Leverkusen gewann Auswärtsspiel in der Muldentalhalle gegen ESA Grimma Volleys mit 3:1 nach Sätzen.",
-    "Die Siegesserie der ESA VOLLEYS ist nach vier erfolgreichen Spielen gegen starke Leverkusenerinnen gerissen.",
-    "Als Artikelquelle ist \"ESA VOLLEYS unterliegen Leverkusen mit 1:3\" aus den VBL-Spieldetails verlinkt."
+    "Die BayerVolleys beendeten die Siegesserie der ESA Grimma Volleys mit einem 3:1-Auswärtserfolg.",
+    "Grimma begann mit hohem Tempo und gewann den ersten Satz, anschließend fand Leverkusen immer besser in die Begegnung.",
+    "Die Gäste übernahmen ab dem zweiten Durchgang die Kontrolle und drehten das Spiel zu drei wichtigen Punkten."
   ],
   "3144": [
-    "Leverkusen verlor Heimspiel in der Ostermann-Arena gegen Eintracht Spontent Düsseldorf mit 2:3 nach Sätzen.",
-    "Zweitliga-Team von Trainer Dirk Sauermann unterliegt Eintracht Spontent Düsseldorf mit 2:3",
-    "Als Artikelquelle ist \"Volleys erleiden einen Dämpfer\" aus den VBL-Spieldetails verlinkt."
+    "Die BayerVolleys unterlagen Eintracht Spontent Düsseldorf in einem umkämpften Heimspiel mit 2:3.",
+    "Leverkusen glich zweimal nach Sätzen aus, verlor den Tiebreak jedoch mit 11:15.",
+    "Marian Mischo war mit 28 Punkten die herausragende Leverkusener Angreiferin, konnte die knappe Niederlage aber nicht verhindern."
   ],
   "3148": [
-    "Leverkusen gewann Heimspiel in der Ostermann-Arena gegen TV Waldgirmes mit 3:1 nach Sätzen.",
-    "Volleyballerinnen zeigen beim 3:1 gegen WALDGIRMES ihre Klasse",
-    "Als Artikelquelle ist \"Erleichterung nach 90 Minuten\" aus den VBL-Spieldetails verlinkt."
+    "Leverkusen besiegte den TV Waldgirmes in rund 90 Minuten mit 3:1 und zog in der Tabelle am Gegner vorbei.",
+    "Die BayerVolleys beherrschten die ersten beiden Sätze mit druckvollen Aufschlägen, variablem Angriff und stabiler Abwehr.",
+    "Nach einem schwächeren dritten Durchgang fanden sie ihre Linie wieder und entschieden den vierten Satz klar für sich."
   ],
   "3157": [
-    "Leverkusen verlor Auswärtsspiel in der SH Gymnasium Antonianum Vechta gegen VfL Oythe mit 1:3 nach Sätzen.",
-    "Nach Satzverlust zeigt Oythe starke Reaktion",
-    "Als Artikelquelle ist \"VfL Oythe gewinnt 3:1 gegen Leverkusen\" aus den VBL-Spieldetails verlinkt."
+    "Die BayerVolleys verpassten beim VfL Oythe eine Überraschung und verloren mit 1:3.",
+    "Leverkusen gewann den ersten Satz mit 25:16, wobei besonders der druckvolle Aufschlag den Favoriten vor große Probleme stellte.",
+    "Oythe reagierte danach mit seinen Topspielerinnen und drehte die Begegnung in den folgenden drei Sätzen."
   ],
   "3168": [
-    "Leverkusen gewann Heimspiel in der Ostermann-Arena gegen Neuseenland-Volleys Markkleeberg mit 3:2 nach Sätzen.",
-    "Zweitliga-Team von Dirk Sauermann setzt sich gegen Markkleeberg 3:2 durch",
-    "Als Artikelquelle ist \"Volleys drehen 0:2-Rückstand\" aus den VBL-Spieldetails verlinkt."
+    "Leverkusen drehte gegen Neuseenland-Volleys Markkleeberg einen 0:2-Satzrückstand und gewann noch mit 3:2.",
+    "In den ersten beiden Durchgängen agierten die BayerVolleys zu fehlerhaft, steigerten sich danach aber deutlich.",
+    "Der Tiebreak blieb bis zum Ende offen und ging mit 16:14 an die Gastgeberinnen."
   ],
   "3171": [
-    "Leverkusen verlor Auswärtsspiel in der Ballsporthalle Vilsbiburg gegen Rote Raben Vilsbiburg mit 0:3 nach Sätzen.",
-    "Der Trainer fliegt für die Partie in Vilsbiburg aus Finnland ein, doch das Team verliert mit 0:3",
-    "Als Artikelquelle ist \"Sauermann kann Volleys nicht helfen\" aus den VBL-Spieldetails verlinkt."
+    "Die BayerVolleys verloren beim Tabellenführer Rote Raben Vilsbiburg mit 0:3.",
+    "Trainer Dirk Sauermann reiste kurzfristig aus Finnland an und stand entgegen der ursprünglichen Planung an der Seitenlinie.",
+    "Auch mit dieser Unterstützung konnte Leverkusen die überlegenen Gastgeberinnen nicht entscheidend unter Druck setzen."
   ],
   "3180": [
-    "Leverkusen gewann Heimspiel in der Ostermann-Arena gegen BBSC Berlin mit 3:0 nach Sätzen.",
-    "Mit einem klaren und verdienten 3 0 Erfolg verabschiedeten die BayerVolleys die Gäste aus der Hauptstadt am letzten Saisonspieltag aus der Liga Pro.",
-    "Als Artikelquelle ist \"BBSC mit Abschied von der Liga Pro\" aus den VBL-Spieldetails verlinkt."
+    "Leverkusen beendete die Saison mit einem 3:0-Heimsieg gegen den BBSC Berlin.",
+    "Tigin Yaglioglu feierte bei seiner Rückkehr als Trainer einen gelungenen Einstand, nachdem Dirk Sauermann sein Amt beendet hatte.",
+    "Die ersten beiden Sätze gingen deutlich an Bayer, im dritten Durchgang vollendeten die Volleys den Erfolg knapp mit 27:25."
   ],
   "3187": [
-    "Leverkusen gewann Auswärtsspiel in der Schulsporthalle des Sportschulzentrum gegen VCO Dresden mit 3:1 nach Sätzen.",
-    "Leverkusen setzt sich am Doppelspieltag jeweils auswärts gegen Grimma und Dresden durch",
-    "Als Artikelquelle ist \"Marian Mischo führt Volleys zu zwei Siegen\" aus den VBL-Spieldetails verlinkt."
+    "Leverkusen gewann auch beim VCO Dresden mit 3:1 und machte damit das erfolgreiche Auswärts-Doppelwochenende perfekt.",
+    "Bereits am Vortag hatten die BayerVolleys nach verlorenem Auftaktsatz in Grimma gewonnen.",
+    "Mit zwei Siegen gegen zuvor besser platzierte Teams trat die Mannschaft die lange Heimreise mit der maximalen Ausbeute an."
   ],
   "3201": [
-    "Leverkusen verlor Heimspiel in der Ostermann-Arena gegen VCO Dresden mit 0:3 nach Sätzen.",
-    "Die Einzelsätze lauteten 20:25, 19:25, 22:25; insgesamt wurden 61:75 Ballpunkte gespielt.",
-    "Nach dem Spiel stand BayerVolleys Leverkusen auf dem 9. Platz."
+    "Leverkusen verlor das Heimspiel gegen den VCO Dresden mit 0:3.",
+    "Die Einzelsätze endeten 20:25, 19:25 und 22:25 bei insgesamt 61:75 Ballpunkten.",
+    "Vor allem im dritten Satz blieb die Partie länger offen, doch Dresden setzte sich auch dort in der Schlussphase durch."
   ]
 };
 

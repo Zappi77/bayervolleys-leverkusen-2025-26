@@ -158,3 +158,15 @@ Die Teamlogos, Spieldetails, Statistik-PDFs, Spielartikel und YouTube-Videos wer
 - Leverkusen gegen ESA Grimma Volleys als nicht verfügbares Video markiert
 - YouTube-Aufrufzahlen fuer 27 verfügbare Videos erfasst
 - defekte Live-Statistik-PDFs fuer drei Spiele durch funktionierende offizielle SAMS-PDFs ersetzt
+
+### 01.07.2026
+
+- offizielle Spielberichte und separate VBL-Live-Spielstatistiken für alle 28 Spiele zugeordnet
+- abweichenden offiziellen SAMSscore-Spielbericht für Spiel #3136 berücksichtigt
+- 53 erreichbare PDF-Links geprüft; fehlende VBL-Live-Statistiken für #3053, #3187 und #3180 als nicht verfügbar gekennzeichnet
+- alle 89 auf 27 Spieldetailseiten hinterlegten Artikel mit Vereinsursprung erfasst; für Spiel #3201 sind keine Artikel hinterlegt
+- Artikel je Spiel in einer eigenen Zeile mit farbigem Vereinskürzel ergänzt
+- Footer mit Copyright sowie Links zu Impressum und Datenschutz ergänzt
+- aus der Köln-Vorlage verbliebene interne Funktions- und CSS-Namen neutral beziehungsweise Leverkusen-spezifisch benannt
+- Saisonbilanz für schmale Ansichten überarbeitet: zweispaltig und gestapelt bis 900 px, einspaltig bis 620 px
+- Kurzberichte aller 28 Spiele aus Ergebnisdaten und vorhandenen Nachberichten auf jeweils drei vollständige Sätze erweitert
